@@ -19,7 +19,7 @@ Here's what that looks like in practice.
 
 ### "Retrieve an ability before you start."
 
-**[ejentum_prompts]**
+![ejentum_prompts](images/ejentum_prompts.png)
 
 This is where every session starts. I'm about to plan the backend infrastructure: Stripe webhooks, Supabase auth, Zuplo gateway, n8n orchestration. Four services that need to talk to each other without dropping data or creating race conditions.
 
@@ -33,7 +33,7 @@ Claude hasn't written any code yet. **It's loading its cognitive operating syste
 
 ### "I have the document and the reasoning ability. Let me inject the context and then explore."
 
-**[ejentum2]**
+![ejentum2](images/ejentum2.png)
 
 Now I'm analyzing the n8n workflow. I ask for a single Ki ability. The API returns an ability with trigger `AGENT_HANDOFF_LINEARIZATION`. It detected from "n8n workflow analysis" that the risk was data shape inconsistency between pipeline nodes.
 
@@ -45,7 +45,7 @@ Claude says *"Let me inject the reasoning context and then explore the codebase.
 
 ### "The ability isn't a perfect match, but the core principle is potent."
 
-**[ejentum3]**
+![ejentum3](images/ejentum3.png)
 
 This is the screenshot I show people who ask about the 62% wrong-domain finding.
 
@@ -61,7 +61,7 @@ The agent *transferred* the principle. The suppression signal (don't apply gener
 
 ### "Got a 4-ability synergy chain. Injecting now."
 
-**[ejentum5]**
+![ejentum5](images/ejentum5.png)
 
 I'm reorganizing the entire documentation directory. This is **Haki mode**: 4 abilities merged. The compound amplification is intense: *semantic_hashing, dense_abstraction, credence_distribution_tracking, context_drift_detection, frame_transition_management.*
 
@@ -77,7 +77,7 @@ This session is actually where I first noticed the Cognitive Scaffolding Thesis:
 
 ### "The API routed here twice, which means this is the dominant cognitive need."
 
-**[ejentum6]** → **[ejentum7]**
+![ejentum6](images/ejentum6.png) → ![ejentum7](images/ejentum7.png)
 
 This is a before/after pair. I'm doing a deep self-exploration of Ejentum's identity, not marketing copy, but understanding what the project actually *is* and what it *proved*.
 
@@ -97,7 +97,7 @@ Why did I switch from Haki to 3 separate Ki calls? Because single mode returns t
 
 ### "Let me absorb the four subfunctions."
 
-**[ejentum8]**
+![ejentum8](images/ejentum8.png)
 
 I'm writing the first blog post about benchmark results. The Haki returns 4 abilities with specific roles:
 - **PRIMARY:** *Narrative Synthesizer* (turn numbers into story)
@@ -111,7 +111,7 @@ The DEPENDENCY and PRIMARY are in *deliberate tension*. The narrative voice want
 
 ### "Execute. Retrieve a single ability to keep u focused."
 
-**[ejentum9]**
+![ejentum9](images/ejentum9.png)
 
 After the Haki scaffold for planning, I switch to Ki for actual execution. One focused ability: *suppress burying_the_key_message_under_unexplained_technical_terms, suppress delivering_all_information_in_one_undifferentiated_block.*
 
@@ -125,7 +125,7 @@ This is the Ki vs Haki pattern in practice. Haki for planning: load 4 perspectiv
 
 ### "Am I presenting the correctness flat result as 'not a problem' because I want the product to look good?"
 
-**[ejentum10]**
+![ejentum10](images/ejentum10.png)
 
 *This is my favorite screenshot.*
 
@@ -143,7 +143,7 @@ I'm the founder. I want the product to look good. The scaffold prevents my agent
 
 ### "KI 1: detect the traces the homepage planted. KI 2: lead with the most powerful sentence. KI 3: anchor in a named, specific act."
 
-**[ejentum13]** → **[ejentum14]**
+![ejentum13](images/ejentum13.png) → ![ejentum14](images/ejentum14.png)
 
 A before/after pair. This is website copy refinement, and the clearest example of cross-domain ability transfer in the entire guide.
 
@@ -166,7 +166,7 @@ That's the product operating outside its "intended" domain. A compression abilit
 
 ### "Design metrics that track trajectories across the game, not just endpoints."
 
-**[ejentum16]**
+![ejentum16](images/ejentum16.png)
 
 I'm building the ARC-AGI-3 evaluation framework. The Ki returns an ability with a specific directive: *track trajectories, not snapshots.* "Each metric should capture a trend, not a point measurement."
 
@@ -178,7 +178,7 @@ The scaffold shaped the methodology. The methodology produced the evidence. **Th
 
 ### "Those are the two claims that make RA²R unique and we're not measuring either of them."
 
-**[ejentum17]**
+![ejentum17](images/ejentum17.png)
 
 *This is where the Cognitive Scaffolding Thesis was born.*
 
@@ -196,7 +196,7 @@ Is that circular? I've thought about it a lot. The answer is no, because the ben
 
 ### "Kill the mechanical template ending in all 311 mechanisms."
 
-**[ejentum18]**
+![ejentum18](images/ejentum18.png)
 
 *The product improving the product.*
 
@@ -215,7 +215,7 @@ Same circularity question from Part 6 applies, same answer. The Ki gives me a fr
 
 ### "I have both Ki and Haki abilities. Let me inject them into my reasoning before proceeding."
 
-**[ejentum19]**
+![ejentum19](images/ejentum19.png)
 
 This is maximum cognitive load with maximum scaffolding. **Both Ki and Haki active simultaneously**. 5 abilities total.
 
@@ -229,7 +229,7 @@ Can you stack Ki and Haki? Yes. Does it always help? No. This was a genuine "exp
 
 ### "Every claim must trace to measured data. No conclusions beyond what the steps support."
 
-**[ejentum20]**
+![ejentum20](images/ejentum20.png)
 
 I'm grounding the 15 use case documents in actual benchmark evidence. The Ki suppresses *post_hoc_rationalization* and *performative_reasoning*.
 
@@ -247,7 +247,7 @@ The same tool that enforces evidence discipline for content creation can flip to
 
 ### "Ejentum is a system of interacting components. Map the loops, not just the parts."
 
-**[ejentum29]** → **[ejentum30]**
+![ejentum29](images/ejentum29.png) → ![ejentum30](images/ejentum30.png)
 
 Before the security arc, one more pattern. Ejentum29 shows 3 Ki abilities being loaded: *Abstraction Ladder Navigator* (traverse concrete→category→principle→meta-principle), *Longitudinal Progress Monitor* (build on what's in memory, not rediscover it), *Systems Dynamics Mapper* (map reinforcing loops and balancing loops, not just parts).
 
@@ -265,7 +265,7 @@ That systems view leads directly to what came next: the most intense use of the 
 
 ### "Can u scan for more security issues still, build a test suite!"
 
-**[ejentum21]**
+![ejentum21](images/ejentum21.png)
 
 The pivot from content work to security auditing happens in one message. The Ki flips the agent's posture instantly: amplify *adversarial_perspective, threat_vector_enumeration, plan_fragility_exposure.* Suppress: *cooperative_world_assumption, optimistic_scenario_lock.*
 
@@ -277,7 +277,7 @@ Claude saves my manual action items to memory and starts *"Puttering..."*, launc
 
 ### "Classify each claim as KNOWN, KNOWABLE, or UNKNOWABLE."
 
-**[ejentum22]** → **[ejentum23]**
+![ejentum22](images/ejentum22.png) → ![ejentum23](images/ejentum23.png)
 
 Before/after pair. ejentum22 is preparation for going public: three Ki abilities for redaction (strip secrets), structure (strongest version of evidence), and credibility (classify certainty levels). The **KNOWN / KNOWABLE / UNKNOWABLE** framework forced the agent to audit its own epistemic state. Claims backed by benchmark data: *KNOWN.* Claims that could be tested but haven't been: *KNOWABLE.* Claims about mechanism that may be unfalsifiable at current capability: *UNKNOWABLE.*
 
@@ -293,7 +293,7 @@ That's the scaffold looking for regressions from the security audit itself. The 
 
 ### "5th round. We proceed with the ritual. Think in set theory, state machines, cryptography, and game theory. Get Haki."
 
-**[ejentum24]**
+![ejentum24](images/ejentum24.png)
 
 *This is the peak.*
 
@@ -313,7 +313,7 @@ The agent didn't just check a list. It analyzed the codebase through four fundam
 
 ### "For each invariant → GUARD → HALT on violation."
 
-**[ejentum25]**
+![ejentum25](images/ejentum25.png)
 
 The agent started generating *its own* reasoning topologies: formal security invariants with mathematical predicates and halt conditions:
 - **B-1:** *Invariant Vigilance* (auth assertions at every step)
@@ -326,7 +326,7 @@ Then it composed all three into a **SUPERMULTI** topology: a compound structure 
 
 ### "Multi-stage attack chains. Credential stuffing → API."
 
-**[ejentum26]**
+![ejentum26](images/ejentum26.png)
 
 The agent generated 4 attack scenarios against our stack. It loaded them as a supermulti topology and identified one dead node. KI-2: *"Infrastructure probing via Netlify calls. Can never be our case."* The scaffold didn't just generate attacks. **It filtered impossible ones.** Honest threat modeling includes knowing which threats *don't* apply to your architecture.
 
@@ -336,7 +336,7 @@ The three live attacks: credential stuffing → API endpoint exploitation, DoS a
 
 ### "Individual abilities find individual bugs. Composed topologies find emergent vulnerabilities at the intersection."
 
-**[ejentum27]**
+![ejentum27](images/ejentum27.png)
 
 Round 16 complete. The Supermulti Attack Simulation found what individual rounds couldn't: an SSRF where a crafted consumer name could manipulate the Supabase REST API query through the service_role key. This vulnerability existed at the **intersection** of the login flow and the Supabase service role; it wasn't in either component individually. It only appeared when the compound topology traced the data flow across both.
 
@@ -346,7 +346,7 @@ That's the thesis of composition. Individual abilities find individual bugs. **C
 
 ### "17 Rounds. 101 Fixes. 107 Tests."
 
-**[ejentum28]**
+![ejentum28](images/ejentum28.png)
 
 *The scoreboard.*
 
