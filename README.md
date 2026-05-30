@@ -1,6 +1,6 @@
 # Ejentum Builder's Playbook
 
-How the builder uses the Logic API on an agentic IDE.
+How the builder uses the Ejentum API on an agentic IDE.
 
 ## Field Notes
 

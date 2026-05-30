@@ -5,11 +5,11 @@
 
 ---
 
-I built the Logic API because I needed it. Not as a product idea, but as a tool I couldn't stop reaching for. Every screenshot in this guide is from a real work session. Not staged. Not cleaned up. Not *"here's what the demo looks like."* This is what it looks like when the person who built the reasoning engine uses it to build everything else.
+I built the Ejentum API because I needed it. Not as a product idea, but as a tool I couldn't stop reaching for. Every screenshot in this guide is from a real work session. Not staged. Not cleaned up. Not *"here's what the demo looks like."* This is what it looks like when the person who built the reasoning engine uses it to build everything else.
 
 What you're about to see is 28 moments across weeks of work: backend infrastructure, benchmark design, website copy, security auditing, blog writing, ability dataset purification, and research. Different tasks. Different days. **Same tool.**
 
-I use Claude Code as my IDE. The Logic API is configured as a skill file: one Markdown file dropped into the project. Claude calls it automatically when it needs reasoning structure, or I tell it to. One curl call, one JSON response, injected *before* the agent reasons. That's the entire integration.
+I use Claude Code as my IDE. The Ejentum API is configured as a skill file: one Markdown file dropped into the project. Claude calls it automatically when it needs reasoning structure, or I tell it to. One curl call, one JSON response, injected *before* the agent reasons. That's the entire integration.
 
 Here's what that looks like in practice.
 
@@ -63,11 +63,11 @@ The agent *transferred* the principle. The suppression signal (don't apply gener
 
 ![ejentum5](images/ejentum5.png)
 
-I'm reorganizing the entire documentation directory. This is **Haki mode**: 4 abilities merged. The compound amplification is intense: *semantic_hashing, dense_abstraction, credence_distribution_tracking, context_drift_detection, frame_transition_management.*
+I'm reorganizing the entire documentation directory. This is **Super mode**: 4 abilities merged. The compound amplification is intense: *semantic_hashing, dense_abstraction, credence_distribution_tracking, context_drift_detection, frame_transition_management.*
 
 But the suppress signals are what make it work: *verbose_retention* (don't keep everything just because it exists), *premature_certainty_crystallization* (don't commit to an organizational scheme before you've seen all the content), *uncontrolled_context_bleed* (don't let one document's context contaminate your judgment of the next).
 
-People ask: *"4 abilities for organizing docs, isn't that overkill?"* It's not. Document reorganization is a multi-dimensional judgment task. You need to compress (Ki-1), track what's credible vs aspirational (Ki-2), detect when your organizational frame is drifting (Ki-3), and prevent premature commitment to a structure (Ki-4). Each ability covers a different failure mode. **Single Ki handles single-failure tasks. Haki handles compound ones.**
+People ask: *"4 abilities for organizing docs, isn't that overkill?"* It's not. Document reorganization is a multi-dimensional judgment task. You need to compress (Ki-1), track what's credible vs aspirational (Ki-2), detect when your organizational frame is drifting (Ki-3), and prevent premature commitment to a structure (Ki-4). Each ability covers a different failure mode. **Single Ki handles single-failure tasks. Super handles compound ones.**
 
 This session is actually where I first noticed the Cognitive Scaffolding Thesis: the agent referenced the abilities *50+ tool calls later* without being re-prompted. The scaffold persisted.
 
@@ -89,7 +89,7 @@ The agent reasoned about *why* the API gave it specific abilities. That's meta-c
 
 In ejentum7, you can see the execution: *"Now let me read deeply across the codebase to understand Ejentum's actual identity, not what it says it is, but what it proved."* The Recursive Self-Model suppression (*naive_self, single_configuration_fixation*) prevented the agent from accepting the marketing narrative. **It forced evidence-based self-assessment.**
 
-Why did I switch from Haki to 3 separate Ki calls? Because single mode returns the full reasoning topology: the complete DAG with all gates and loops. Multi mode returns a merged, condensed version. When I need the full execution structure for each ability, I call single three times.
+Why did I switch from Super to 3 separate Ki calls? Because single mode returns the full reasoning topology: the complete DAG with all gates and loops. Adaptive mode returns a merged, condensed version. When I need the full execution structure for each ability, I call single three times.
 
 ---
 
@@ -99,7 +99,7 @@ Why did I switch from Haki to 3 separate Ki calls? Because single mode returns t
 
 ![ejentum8](images/ejentum8.png)
 
-I'm writing the first blog post about benchmark results. The Haki returns 4 abilities with specific roles:
+I'm writing the first blog post about benchmark results. The Super returns 4 abilities with specific roles:
 - **PRIMARY:** *Narrative Synthesizer* (turn numbers into story)
 - **DEPENDENCY:** *Assumption Interrogator* (challenge every premise before using it)
 - **AMPLIFIER:** *Bias Detector* (catch the writer's own bias toward positive framing)
@@ -113,13 +113,13 @@ The DEPENDENCY and PRIMARY are in *deliberate tension*. The narrative voice want
 
 ![ejentum9](images/ejentum9.png)
 
-After the Haki scaffold for planning, I switch to Ki for actual execution. One focused ability: *suppress burying_the_key_message_under_unexplained_technical_terms, suppress delivering_all_information_in_one_undifferentiated_block.*
+After the Super scaffold for planning, I switch to Ki for actual execution. One focused ability: *suppress burying_the_key_message_under_unexplained_technical_terms, suppress delivering_all_information_in_one_undifferentiated_block.*
 
 The directive: **"Lead with finding. Layer: summary → narrative → data."**
 
 Then Claude does something I didn't ask for: it launches sub-agents to verify every number against the source benchmark files *before writing*. The ability told it to lead with findings. The agent interpreted "lead with findings" as *"I'd better make sure my findings are correct before I lead with them."*
 
-This is the Ki vs Haki pattern in practice. Haki for planning: load 4 perspectives, create tension, explore the problem space. Ki for execution: one sharp directive, stay focused, verify before you publish. **More abilities doesn't mean better. It means different.**
+This is the Ki vs Super pattern in practice. Super for planning: load 4 perspectives, create tension, explore the problem space. Ki for execution: one sharp directive, stay focused, verify before you publish. **More abilities doesn't mean better. It means different.**
 
 ---
 
@@ -129,7 +129,7 @@ This is the Ki vs Haki pattern in practice. Haki for planning: load 4 perspectiv
 
 *This is my favorite screenshot.*
 
-Claude is writing about the EjBench results and the Haki scaffold forces it to confront its own bias. The DEPENDENCY ability literally asks: *"Check my own biases: am I presenting the correctness flat result as 'not a problem' because I want the product to look good? Am I anchoring on the positive quality numbers?"*
+Claude is writing about the EjBench results and the Super scaffold forces it to confront its own bias. The DEPENDENCY ability literally asks: *"Check my own biases: am I presenting the correctness flat result as 'not a problem' because I want the product to look good? Am I anchoring on the positive quality numbers?"*
 
 The agent is questioning whether it's being genuinely analytical or *performing* analysis. The AMPLIFIER adds: *"Don't lock onto 'quality improved = success.' The correctness regression is real data. Give it proportional weight."*
 
@@ -213,17 +213,17 @@ Same circularity question from Part 6 applies, same answer. The Ki gives me a fr
 
 ## Part 8: The Deep Exploration
 
-### "I have both Ki and Haki abilities. Let me inject them into my reasoning before proceeding."
+### "I have both Ki and Super abilities. Let me inject them into my reasoning before proceeding."
 
 ![ejentum19](images/ejentum19.png)
 
-This is maximum cognitive load with maximum scaffolding. **Both Ki and Haki active simultaneously**. 5 abilities total.
+This is maximum cognitive load with maximum scaffolding. **Both Ki and Super active simultaneously**. 5 abilities total.
 
-The Ki is for cross-domain structural analysis: amplify *distal_analogies, structural_isomorphisms, cross_domain_bridges.* Suppress: *functional_fixedness, domain_lock.* The Haki is for fractal depth audit: suppress *"Don't assume patterns hold across scales without verification."*
+The Ki is for cross-domain structural analysis: amplify *distal_analogies, structural_isomorphisms, cross_domain_bridges.* Suppress: *functional_fixedness, domain_lock.* The Super is for fractal depth audit: suppress *"Don't assume patterns hold across scales without verification."*
 
 Then Claude maps out a comprehensive multi-axis exploration across the website, use cases, product structure, pricing, and content layers. It spins up parallel exploration agents to systematically work through each axis.
 
-Can you stack Ki and Haki? Yes. Does it always help? No. This was a genuine "explore everything" task: multi-dimensional, multi-scale, multi-domain. That's when stacking works. For a focused task like *"write this paragraph"* or *"fix this bug,"* single Ki is better. **Know when each applies.**
+Can you stack Ki and Super? Yes. Does it always help? No. This was a genuine "explore everything" task: multi-dimensional, multi-scale, multi-domain. That's when stacking works. For a focused task like *"write this paragraph"* or *"fix this bug,"* single Ki is better. **Know when each applies.**
 
 ---
 
@@ -291,13 +291,13 @@ That's the scaffold looking for regressions from the security audit itself. The 
 
 ---
 
-### "5th round. We proceed with the ritual. Think in set theory, state machines, cryptography, and game theory. Get Haki."
+### "5th round. We proceed with the ritual. Think in set theory, state machines, cryptography, and game theory. Get Super."
 
 ![ejentum24](images/ejentum24.png)
 
 *This is the peak.*
 
-I pushed the agent to round 5 of the security audit and requested Haki. What came back is the most sophisticated scaffold in the entire collection. Four mental paradigm shifts:
+I pushed the agent to round 5 of the security audit and requested Super. What came back is the most sophisticated scaffold in the entire collection. Four mental paradigm shifts:
 
 **Think in SET THEORY:** *Security_Controls ⊂ All_Attacks.* What's in the complement? Every control you implemented is a subset of all possible attacks. The scaffold asks: what's in the set of attacks you *didn't* control for?
 
@@ -350,7 +350,7 @@ That's the thesis of composition. Individual abilities find individual bugs. **C
 
 *The scoreboard.*
 
-**17 rounds** of Ki and Haki-guided security auditing. **101 fixes.** **107 tests.** Security fixes: 68. Performance fixes: 8. Code quality fixes: 11. Infrastructure fixes: 8. Frontend fixes: 6.
+**17 rounds** of Ki and Super-guided security auditing. **101 fixes.** **107 tests.** Security fixes: 68. Performance fixes: 8. Code quality fixes: 11. Infrastructure fixes: 8. Frontend fixes: 6.
 
 The headline finding: the longitudinal Ki caught an orphan cleanup bug in the regenerate endpoint: the *exact same bug pattern* fixed in round 12 for POST /api-keys, but the fix was never propagated to the regenerate path. A fix-propagation failure. The classic *"when a bug exists in two code paths and only one gets fixed."*
 
@@ -370,13 +370,13 @@ Standard testing doesn't catch this because it doesn't have cross-round memory. 
 
 The patterns that emerged:
 
-**Ki for execution, Haki for planning.** When the task has one failure mode, single Ki gives you one sharp scaffold. When the task spans multiple dimensions, Haki gives you 4 perspectives in compound suppression. I switch between them constantly, sometimes within the same session.
+**Ki for execution, Super for planning.** When the task has one failure mode, single Ki gives you one sharp scaffold. When the task spans multiple dimensions, Super gives you 4 perspectives in compound suppression. I switch between them constantly, sometimes within the same session.
 
 **The suppression signals matter more than the domain match.** An ability about failure mode classification worked for naming conventions. A compression ability worked for editorial precision. Suppression is domain-agnostic because it targets universal reasoning shortcuts, not domain-specific knowledge.
 
 **The scaffold persists.** 50+ tool calls later, 17 security rounds later, the agent still references abilities injected at the start. Half-life of 24 steps, measured on ARC-AGI-3. The scaffold doesn't fire once and disappear. **It becomes a persistent attention anchor in the agent's context.**
 
-**The product improves the product.** I use Ki abilities to purify Ki abilities. I use the scaffold to design the benchmark that validates the scaffold. I use the Haki to write honestly about the Haki results, *including the regressions.* The dogfooding is recursive and genuine.
+**The product improves the product.** I use Ki abilities to purify Ki abilities. I use the scaffold to design the benchmark that validates the scaffold. I use the Super to write honestly about the Super results, *including the regressions.* The dogfooding is recursive and genuine.
 
 **You don't need a playground.** You have your IDE. Drop the skill file. The first call takes 5 seconds. The first *"that's different"* moment takes one task.
 
